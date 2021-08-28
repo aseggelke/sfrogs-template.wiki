@@ -32,6 +32,8 @@ Der Werdegang/Ausbildung soll zeitlich andersrum dargestellt werden.
 
 Verwendung der Logos der Amtsgerichte muss abgeklärt werden. Datenschutz@ag-waldbroel.nrw.de  Datenschutz@ag-gummersbach.nrw.de
 
+Impressum: Wenn Zulassung benötigt —> den Namen und die Adresse der Aufsichtsbehörde + Link auf die Website der Behörde
+
 Email Adresse soll geändert werden zu der von ProSozial.
 
 Abklären ob Hosting übernommen werden kann bei https://www.prosozial.de/
