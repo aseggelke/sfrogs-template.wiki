@@ -35,3 +35,7 @@ Verwendung der Logos der Amtsgerichte muss abgeklärt werden. Datenschutz@ag-wal
 Email Adresse soll geändert werden zu der von ProSozial.
 
 Abklären ob Hosting übernommen werden kann bei https://www.prosozial.de/
+
+### Meeting vom XX.XX
+
+Die Logos der Amtsgerichte dürfen nicht verwendet werden.
