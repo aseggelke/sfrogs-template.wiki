@@ -49,3 +49,12 @@ Design:
 - Lücke zwischen Einleitung und Berufsbetreuer Beruf Komponente füllen?
 - Text Komponente "Über mich" ändern?
 - Neue Überarbeitung des Designs ok?
+
+
+
+__________
+
+Design Fragen:
+- Hovereffekt bei Menüpunkte?
+- Bild zuhscneiden Was macht ein berufsbetreuer
+- Impressum/Datenschutz Seite
