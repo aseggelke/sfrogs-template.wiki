@@ -41,20 +41,11 @@ Abklären ob Hosting übernommen werden kann bei https://www.prosozial.de/
 ### Meeting vom XX.XX
 
 Die Logos der Amtsgerichte dürfen nicht verwendet werden.
-
-Wie lautet die E-Mail von prozozial?
-Wer ist der Ansprechpartner wegen des Hostings von ProSozial?
-
-Design:
-- Lücke zwischen Einleitung und Berufsbetreuer Beruf Komponente füllen?
-- Text Komponente "Über mich" ändern?
-- Neue Überarbeitung des Designs ok?
-
-
-
-__________
+Hosting klappt nicht über ProSozial
 
 Design Fragen:
-- Hovereffekt bei Menüpunkte?
+- Hovereffekt bei Menüpunkte (auch mobile)?
 - Bild zuhscneiden Was macht ein berufsbetreuer
 - Impressum/Datenschutz Seite
+- Logo austauschen "Hochkommata" bei Meine Philo
+- Abstand einbauen bei Meine Ausbildung in den Kästchen
