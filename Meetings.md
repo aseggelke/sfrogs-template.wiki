@@ -49,3 +49,4 @@ Design Fragen:
 - Impressum/Datenschutz Seite
 - Logo austauschen "Hochkommata" bei Meine Philo
 - Abstand einbauen bei Meine Ausbildung in den Kästchen
+- Logo Browsertag? Font muss doch etwas dünner
