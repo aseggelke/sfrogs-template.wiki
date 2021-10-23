@@ -62,7 +62,6 @@ Punkte von Ihr:
 ## ToDo
 1. Schriftfarbe auf der Hauptseite bitte anpassen -> Entweder komplett Schwarz oder mit schwarzem Rahmen, sodass diese besser sichtbar/erkennbar ist. --> Warum? Meint Sie vielleicht nicht das weiß auf der Startseite?
 3. Wurde die Mail-Adresse auf der Hauptseite bereits von dir angelegt? Falls ja, sende mir bitte die Zugangsdaten, sodass ich die Mails bspw. mit Thunderbird auch abrufen kann.
-7. Datenschutz Seite bitte anlegen!
 - Bild zuhscneiden Was macht ein berufsbetreuer.
 - Impressum/Datenschutz Seite
 - Logo Browsertag? Font muss doch etwas dünner
