@@ -43,10 +43,27 @@ Abklären ob Hosting übernommen werden kann bei https://www.prosozial.de/
 Die Logos der Amtsgerichte dürfen nicht verwendet werden.
 Hosting klappt nicht über ProSozial
 
-Design Fragen:
-- Hovereffekt bei Menüpunkte (auch mobile)?
-- Bild zuhscneiden Was macht ein berufsbetreuer
+Design:
+- Hovereffekt bei Menüpunkte (auch mobile)? Erledigt
+- Logo austauschen "Hochkommata" bei Meine Philo. Erledigt
+- Abstand einbauen bei Meine Ausbildung in den Kästchen. Erledigt
+
+
+Punkte von Ihr:
+2.Tel-Nr. überall ersetzen mit: 02262 / 30 50 390. Erledigt
+4. (Nur Desktop) Bereich "Was macht ein Berufsbetreuer" -> Button "mehr erfahren" löschen. Erledigt
+5. (Nur Desktop) Bereich "Meine Arbeitsbereiche" -> Satz abgeschnitten -> Menschen mit psychischen ... -> Einschränkungen ergänzen. Erledigt
+5.1 (Nur Mobil) Bereich "Meine Arbeitsbereiche" -> Satzzeichen Punkt bei "Menschen mit psychischen Einschränkungen" entfernen. Erledigt
+6. Bereich "Ausbildung" -> Falsches Jahr angegeben -> Berufsbetreuerin ab 2020, nicht 2021. Erledigt
+8. Schriftzug am Ende der Seite: made with heart .... bitte entfernen, sofern möglich. Erledigt
+9. (Nur Mobil) Bereich "Willkommen auf meiner Webseite" -> Satz am Ende abgeschnitten, bitte aus Desktop Seite ergänzen. erledigt
+10. Aufzählung/Darstellung im Bereich "Seminare" ändern, siehe Bild im Anhang. erledigt
+
+## ToDo
+1. Schriftfarbe auf der Hauptseite bitte anpassen -> Entweder komplett Schwarz oder mit schwarzem Rahmen, sodass diese besser sichtbar/erkennbar ist. --> Warum? Meint Sie vielleicht nicht das weiß auf der Startseite?
+3. Wurde die Mail-Adresse auf der Hauptseite bereits von dir angelegt? Falls ja, sende mir bitte die Zugangsdaten, sodass ich die Mails bspw. mit Thunderbird auch abrufen kann.
+7. Datenschutz Seite bitte anlegen!
+- Bild zuhscneiden Was macht ein berufsbetreuer.
 - Impressum/Datenschutz Seite
-- Logo austauschen "Hochkommata" bei Meine Philo
-- Abstand einbauen bei Meine Ausbildung in den Kästchen
 - Logo Browsertag? Font muss doch etwas dünner
+- Einen Verweis zu uns einfügen
