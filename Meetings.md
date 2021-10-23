@@ -66,3 +66,4 @@ Punkte von Ihr:
 - Impressum/Datenschutz Seite
 - Logo Browsertag? Font muss doch etwas dünner
 - Einen Verweis zu uns einfügen
+- Seitenname Browser anpassen
