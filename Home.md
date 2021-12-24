@@ -24,11 +24,11 @@
 <br>oder
 <br>
 <br>Konzeption Design Lite:
-* Optimierung des Kundenvorschlags hinsichtlich der User Experience 
-* Vorlage eines interaktiven Prototypen
-<br>**=> 200 Euro**
+<br>* Optimierung des Kundenvorschlags hinsichtlich der User Experience 
+<br>* Vorlage eines interaktiven Prototypen
+<br>=> 200 Euro
 <br>
-<br>Texte und ggf. Bilder werden vom Auftraggeber vorgegeben. 
+Texte und ggf. Bilder werden vom Auftraggeber vorgegeben. 
 
 
 
